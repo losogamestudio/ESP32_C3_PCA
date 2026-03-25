@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Footprint") (type "KiCad") (uri "${KICAD_ONEDRIVE}/ESP32_C3_PCA/lib/Footprint.pretty") (options "") (descr ""))
+)
